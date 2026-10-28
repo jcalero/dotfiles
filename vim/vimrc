@@ -22,6 +22,7 @@ Plug 'crusoexia/vim-monokai'                      " Monokai theme
 Plug 'junegunn/fzf', { 'do': { -> fzf#install() } } " fzf installer
 Plug 'junegunn/fzf.vim'                           " fuzzy file searcher & ripgrep integration
 Plug 'mustache/vim-mustache-handlebars'           " Mustache/handlebars support
+Plug 'pasky/claude.vim'                           " Claude AI pair programmer
 
 call plug#end()
 
@@ -78,7 +79,7 @@ inoremap <silent> <C-s> <Esc>:update<CR>
 vnoremap <silent> <C-s> <C-o>:update<CR>
 
 " Toggle NERDTree explorer
-map <silent> <C-I> :NERDTreeToggle<CR>
+map <silent> <Tab> :NERDTreeToggle<CR>
 
 " Un-highlight
 noremap <silent> <Leader>z :noh<CR>
